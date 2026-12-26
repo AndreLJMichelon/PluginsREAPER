@@ -6,6 +6,10 @@
         <source file="Ativar auxiliares Michelon.lua" type="script" hash="122045762a1bc5041c3655e813e6c0a4922f2a5cc291dba0e23880246f641f77e1bc" main="main">https://github.com/AndreLJMichelon/PluginsREAPER/releases/download/catalogo-1/Ativar-auxiliares-Michelon-1.0-Ativar-auxiliares-Michelon.lua</source>
         <source file="Michelon Plugins.lua" type="script" hash="12203f49e48c400a804102a861f5c6db5a79534ab0b0d68243b3b82d9ec87dce2a4a">https://github.com/AndreLJMichelon/PluginsREAPER/releases/download/catalogo-1/Ativar-auxiliares-Michelon-1.0-Michelon-Plugins.lua</source>
       </version>
+      <version name="1.1" author="André Michelon">
+        <source file="Ativar auxiliares Michelon.lua" type="script" hash="122066b527844827927d6d5fd723c9d340a7320899e4e2cf8f8a29230424a69fe196" main="main">https://github.com/AndreLJMichelon/PluginsREAPER/releases/download/catalogo-2/Ativar-auxiliares-Michelon-1.1-Ativar-auxiliares-Michelon.lua</source>
+        <source file="Michelon Plugins.lua" type="script" hash="12203f49e48c400a804102a861f5c6db5a79534ab0b0d68243b3b82d9ec87dce2a4a">https://github.com/AndreLJMichelon/PluginsREAPER/releases/download/catalogo-2/Ativar-auxiliares-Michelon-1.1-Michelon-Plugins.lua</source>
+      </version>
     </reapack>
     <reapack name="Michelon FFT OSC.jsfx" type="effect" desc="FFT OSC">
       <version name="2.2.42" author="André Michelon">
@@ -22,6 +26,32 @@
         <source file="Michelon Monitor MIDI/Michelon Musica Clara.png" type="effect" hash="122022d3039c3dda6625daf39d128486ae06d5ebbae0b3862e59579471ae4c8beb41">https://github.com/AndreLJMichelon/PluginsREAPER/releases/download/catalogo-1/Michelon-Monitor-MIDI-3.4.67-Michelon-Musica-Clara.png</source>
         <source file="Michelon Monitor MIDI/Michelon MIDI Superficie.jsfx-inc" type="effect" hash="1220f077309a76d3c7affb356f9af3eb291b5bfa350472ebbe7ed1f3eb7eddf229de">https://github.com/AndreLJMichelon/PluginsREAPER/releases/download/catalogo-1/Michelon-Monitor-MIDI-3.4.67-Michelon-MIDI-Superficie.jsfx-inc</source>
         <source file="Michelon MIDI.lua" type="script" hash="1220c1d737cf45cf9e98677294b52d43b21f47bf2ad94a626f6464b1eb715062a420">https://github.com/AndreLJMichelon/PluginsREAPER/releases/download/catalogo-1/Michelon-Monitor-MIDI-3.4.67-Michelon-MIDI.lua</source>
+      </version>
+      <version name="3.4.67.1" author="André Michelon">
+        <source file="Michelon Monitor MIDI/Michelon Monitor MIDI.jsfx" type="effect" hash="122042c284cad6679aeef6b8043cef9e5075fa453adaead703944f20e478bf6bbade">https://github.com/AndreLJMichelon/PluginsREAPER/releases/download/catalogo-2/Michelon-Monitor-MIDI-3.4.67.1-Michelon-Monitor-MIDI.jsfx</source>
+        <source file="Michelon Monitor MIDI/Michelon Musica.png" type="effect" hash="12208b32d5a32e73da9cd59e46ac0f09f1c5e0cdaf0894bc486aebacaf884ef687d1">https://github.com/AndreLJMichelon/PluginsREAPER/releases/download/catalogo-2/Michelon-Monitor-MIDI-3.4.67.1-Michelon-Musica.png</source>
+        <source file="Michelon Monitor MIDI/Michelon Musica Clara.png" type="effect" hash="122022d3039c3dda6625daf39d128486ae06d5ebbae0b3862e59579471ae4c8beb41">https://github.com/AndreLJMichelon/PluginsREAPER/releases/download/catalogo-2/Michelon-Monitor-MIDI-3.4.67.1-Michelon-Musica-Clara.png</source>
+        <source file="Michelon Monitor MIDI/Michelon MIDI Superficie.jsfx-inc" type="effect" hash="1220f077309a76d3c7affb356f9af3eb291b5bfa350472ebbe7ed1f3eb7eddf229de">https://github.com/AndreLJMichelon/PluginsREAPER/releases/download/catalogo-2/Michelon-Monitor-MIDI-3.4.67.1-Michelon-MIDI-Superficie.jsfx-inc</source>
+      </version>
+    </reapack>
+    <reapack name="Michelon MIDI.lua" desc="Michelon MIDI (biblioteca compartilhada)" type="script">
+      <version name="1.0" author="André Michelon">
+        <source file="Auxiliar MIDI/Michelon MIDI.lua" type="script" hash="1220c1d737cf45cf9e98677294b52d43b21f47bf2ad94a626f6464b1eb715062a420">https://github.com/AndreLJMichelon/PluginsREAPER/releases/download/catalogo-2/Michelon-MIDI-1.0-Michelon-MIDI.lua</source>
+      </version>
+    </reapack>
+    <reapack name="Michelon Controlador MIDI.jsfx" desc="Controlador MIDI" type="effect">
+      <version name="2.8.51" author="André Michelon">
+        <source file="Michelon Controlador MIDI/Michelon Controlador MIDI.jsfx" type="effect" hash="1220873d527235bc9c8bff00801064cb0d789a20f659c430f1f14305d443d909bfe3">https://github.com/AndreLJMichelon/PluginsREAPER/releases/download/catalogo-2/Michelon-Controlador-MIDI-2.8.51-Michelon-Controlador-MIDI.jsfx</source>
+        <source file="Michelon Controlador MIDI/Michelon Musica.png" type="effect" hash="12208b32d5a32e73da9cd59e46ac0f09f1c5e0cdaf0894bc486aebacaf884ef687d1">https://github.com/AndreLJMichelon/PluginsREAPER/releases/download/catalogo-2/Michelon-Controlador-MIDI-2.8.51-Michelon-Musica.png</source>
+        <source file="Michelon Controlador MIDI/Michelon Musica Clara.png" type="effect" hash="122022d3039c3dda6625daf39d128486ae06d5ebbae0b3862e59579471ae4c8beb41">https://github.com/AndreLJMichelon/PluginsREAPER/releases/download/catalogo-2/Michelon-Controlador-MIDI-2.8.51-Michelon-Musica-Clara.png</source>
+        <source file="Michelon Controlador MIDI/Michelon MIDI Superficie.jsfx-inc" type="effect" hash="1220f077309a76d3c7affb356f9af3eb291b5bfa350472ebbe7ed1f3eb7eddf229de">https://github.com/AndreLJMichelon/PluginsREAPER/releases/download/catalogo-2/Michelon-Controlador-MIDI-2.8.51-Michelon-MIDI-Superficie.jsfx-inc</source>
+      </version>
+    </reapack>
+    <reapack name="Michelon Analisador de Acordes MIDI.jsfx" desc="Analisador de Acordes MIDI" type="effect">
+      <version name="1.4.30" author="André Michelon">
+        <source file="Michelon Analisador de Acordes MIDI/Michelon Analisador de Acordes MIDI.jsfx" type="effect" hash="1220fe08ed0efdd2ec56beb3c479f1e8abe4b9ad07e5cbdb934f8a2daadf0969182d">https://github.com/AndreLJMichelon/PluginsREAPER/releases/download/catalogo-2/Michelon-Analisador-de-Acordes-MIDI-1.4.30-Michelon-Analisador-de-Acordes-MIDI.jsfx</source>
+        <source file="Michelon Analisador de Acordes MIDI/Michelon Musica.png" type="effect" hash="12208b32d5a32e73da9cd59e46ac0f09f1c5e0cdaf0894bc486aebacaf884ef687d1">https://github.com/AndreLJMichelon/PluginsREAPER/releases/download/catalogo-2/Michelon-Analisador-de-Acordes-MIDI-1.4.30-Michelon-Musica.png</source>
+        <source file="Michelon Analisador de Acordes MIDI/Michelon Musica Clara.png" type="effect" hash="122022d3039c3dda6625daf39d128486ae06d5ebbae0b3862e59579471ae4c8beb41">https://github.com/AndreLJMichelon/PluginsREAPER/releases/download/catalogo-2/Michelon-Analisador-de-Acordes-MIDI-1.4.30-Michelon-Musica-Clara.png</source>
       </version>
     </reapack>
   </category>

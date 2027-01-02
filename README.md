@@ -4,10 +4,10 @@ Plugins JSFX para REAPER da André Michelon Música.
 
 | Plugin | Versão |
 | --- | --- |
-| FFT OSC | 2.2.42 |
-| Monitor MIDI | 3.4.67 |
-| Analisador de Acordes MIDI | 1.4.30 |
-| Controlador MIDI | 2.8.51 |
+| [FFT OSC](https://andremichelon.com.br/plugins/fft-osc/) | 2.2.43 |
+| [Monitor MIDI](https://andremichelon.com.br/plugins/monitor-midi/) | 3.4.68 |
+| [Analisador de Acordes MIDI](https://andremichelon.com.br/plugins/analisador-de-acordes-midi/) | 1.4.31 |
+| [Controlador MIDI](https://andremichelon.com.br/plugins/controlador-midi/) | 2.8.52 |
 
 No REAPER, abra **Extensions → ReaPack → Import repositories…** e informe a URL do índice:
 
